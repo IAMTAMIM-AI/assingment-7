@@ -10,7 +10,7 @@ It's used because it makes a code It visually represents the UI structure. It al
 
 * State
 Data managed inside the component.
-Mutable (Can be changed using a setter .
+Mutable (Can be changed using a) .
 To track internal data that changes over time.
 
 *Props
